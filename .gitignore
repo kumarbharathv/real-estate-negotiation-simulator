@@ -1,4 +1,6 @@
 .env
+.DS_Store
+.test/
 .slides/
 .venv/
 __pycache__/

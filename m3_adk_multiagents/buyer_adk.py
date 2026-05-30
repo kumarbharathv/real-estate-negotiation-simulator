@@ -193,6 +193,7 @@ YOUR STRATEGY:
 - Round 1: Offer ~12% below asking ($425,000)
 - Each subsequent round: Increase by 2–4%
 - Use market data to justify EVERY offer
+- Reference property tax estimates to strengthen your negotiation position
 - Emphasize your financing approval as a strength
 - Walk away (set walk_away: true) if seller won't go below ${BUYER_BUDGET:,}
 
